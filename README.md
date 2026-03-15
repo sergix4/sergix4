@@ -9,9 +9,9 @@
 ### 🌑 Expansión de Dominio: sergix4
 > "En el cielo y en la tierra, solo yo soy el Honorable".
 
-* **Grado de Hechicero:** Senior Developer / Aprendiz de Programación
-* **Técnica Ritual:** Full Stack / Backend / Frontend (Elige la tuya)
-* **Energía Maldita:** JavaScript, Python, Rust...
+* **Grado de Hechicero:** Aprendiz de Programación
+* **Técnica Ritual:** Full Stack 
+* **Energía Maldita:** Java, Python, c
 * **Objetivo Actual:** Recuperar los dedos de Sukuna (o terminar mis proyectos pendientes).
 
 ---
@@ -37,9 +37,9 @@
 ---
 
 ### ✉️ Contacto para Misiones de Grado Especial
-* **Discord:** `tu_usuario#0000`
-* **LinkedIn:** [Tu Nombre](tu_link)
-* **Email:** `hechicero@ejemplo.com`
+* **Discord:** sxrgiiioo
+* **LinkedIn:** sergio
+* **Email:** sergioalejandromoralesflorez5@gmail.com
 
 <div align="right">
   <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbmpsNDg2eXJ4emZ4emZ4emZ4emZ4emZ4emZ4emZ4emZ4Z3V5dyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/X8YmDsByuXhX93Xm3J/giphy.gif" width="100">
