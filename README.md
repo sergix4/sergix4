@@ -42,5 +42,5 @@
 * **Email:** sergioalejandromoralesflorez5@gmail.com
 
 <div align="right">
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbmpsNDg2eXJ4emZ4emZ4emZ4emZ4emZ4emZ4emZ4emZ4Z3V5dyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/X8YmDsByuXhX93Xm3J/giphy.gif" width="100">
+  <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExOXI1ZnAybjk4bWs3YjR2YnM2Z3RucDRqMjdzdzVkY3R3YjFkYzR3dyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/JGuSzycYCMRRbsTIkU/giphy.gif">
 </div>
