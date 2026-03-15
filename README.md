@@ -1,7 +1,7 @@
 # 🤞 Exorcizando Bugs y Maldiciones de Código
 
 <div align="center">
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNGJreGZ4ZzRyeGZ4ZzRyeGZ4ZzRyeGZ4ZzRyeGZ4ZzRyeGZ4ZyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/12m3hgSdtEHC7u/giphy.gif" width="600" alt="Gojo Satoru">
+  <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExb244MTN3c2FsMWNtaW9zMjh1OHN5eDNrc2hlcXoweHVhazgyOWxzMiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/pn20J0TCSy7L1a5Nmh/giphy.gif">
 </div>
 
 ---
